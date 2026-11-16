@@ -275,12 +275,12 @@ namespace LOST_AND_FOUND_1
             string user = txtUsername.Text.Trim();
             string pass = txtPassword.Text.Trim();
 
-            // Gumagana kahit lowercase 'admin' o capitalized 'Admin'
+            
             if (user.Equals("admin", StringComparison.OrdinalIgnoreCase) && pass.Equals("admin123", StringComparison.OrdinalIgnoreCase))
             {
                 MessageBox.Show("Login Successful! Welcome, Admin.", "Campus Find", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
-                // Bubukas ang B. Dashboard Window
+                
                 DashboardWindow dash = new DashboardWindow();
                 dash.FormClosed += (s, args) => this.Close();
                 dash.Show();
@@ -293,9 +293,7 @@ namespace LOST_AND_FOUND_1
         }
     }
 
-    // =========================================================================
-    // B. DASHBOARD WINDOW (Awtomatikong bubukas pagkatapos mag-login)
-    // =========================================================================
+    
     public class DashboardWindow : Form
     {
         public DashboardWindow()
